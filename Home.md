@@ -1,6 +1,6 @@
 Welcome to the wiki page of the PathFinder project! Feel free to visit it on [Google Sites](sites.google.com/site/digitaljupiteriso2/projects/)
 
-* [OSM PathFinder](https://github.com/gomezportillo/PathFinder/wiki/OSM-PathFinder-::--Digital-Jupiter)
+* [OSM PathFinder](https://github.com/Digital-Jupiter/OSMPathFinder/wiki/OSM-PathFinder-::--Digital-Jupiter)
 
 
 <p align="center">
